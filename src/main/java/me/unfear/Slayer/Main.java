@@ -1,6 +1,12 @@
 package me.unfear.Slayer;
 
-import me.unfear.Slayer.commands.*;
+import me.unfear.Slayer.commands.CancelTaskCommand;
+import me.unfear.Slayer.commands.CollectRewardCommand;
+import me.unfear.Slayer.commands.GivePointsCommand;
+import me.unfear.Slayer.commands.ReloadSlayerCommand;
+import me.unfear.Slayer.commands.SlayerBuyCommand;
+import me.unfear.Slayer.commands.SlayerCommand;
+import me.unfear.Slayer.commands.StartTaskCommand;
 import me.unfear.Slayer.listeners.EntityDeathListener;
 import me.unfear.Slayer.listeners.SpawnerSpawnListener;
 import me.unfear.Slayer.mobtypes.MobTypeLoader;
@@ -53,6 +59,7 @@ public class Main extends JavaPlugin {
                 slayerLoader.save();
             }
         }.runTaskTimer(this, slayerLoader.getSaveTimer() * 20L, slayerLoader.getSaveTimer() * 20L);
+
     }
 
     public void onDisable() {
